@@ -1,0 +1,30 @@
+{
+  "name": "sliding-window-limit",
+  "version": "1.6.0",
+  "description": "Sliding window rate limiter with an optional Express-style middleware",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "lib/"
+  ],
+  "keywords": [
+    "rate",
+    "limit",
+    "rate-limit",
+    "sliding-window",
+    "throttle",
+    "middleware",
+    "express"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dav-tester/sliding-window-limit.git"
+  },
+  "author": "dav-tester"
+}
